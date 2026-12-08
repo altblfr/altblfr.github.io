@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>altblfr | Roblox Scripter</title>
+  <meta name="description" content="altblfr | Roblox Scripter with 3+ years of experience and 62M+ contributed game visits." />
+  <meta name="theme-color" content="#f59e0b" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://altblfr.github.io/" />
+  <meta property="og:title" content="altblfr | Roblox Portfolio" />
+  <meta property="og:description" content="Roblox Scripter with 3+ years of experience and 62M+ contributed game visits." />
+  <meta property="og:image" content="https://altblfr.github.io/assets/thumbnail.jpg?v=22" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="altblfr | Roblox Portfolio" />
+  <meta name="twitter:description" content="Roblox Scripter with 3+ years of experience and 62M+ contributed game visits." />
+  <meta name="twitter:image" content="https://altblfr.github.io/assets/thumbnail.jpg?v=22" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=22" />
+  <link rel="icon" type="image/png" href="assets/favicon.png?v=22" />
+  <link rel="apple-touch-icon" href="assets/favicon.png?v=22" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=22" />
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <nav class="nav-inner" aria-label="Primary">
+      <a href="#home" class="brand">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>altblfr</span>
+        <span class="brand-tag">Roblox Portfolio</span>
+      </a>
+      <div class="nav-links">
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#work" class="nav-link" data-section="work">Work</a>
+        <a href="#games" class="nav-link" data-section="games">Games</a>
+        <a href="#pricing" class="nav-link" data-section="pricing">Pricing</a>
+        <a href="#contact" class="nav-cta" data-section="contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero reveal">
+      <div class="hero-copy">
+        <div class="status-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>AVAILABLE FOR COMMISSIONS</span>
+        </div>
+
+        <h1 class="hero-title">ALTBLFR</h1>
+        <p class="hero-subtitle">Roblox Scripter</p>
+        <p class="hero-desc">
+          I script fast, clean, reliable systems for Roblox games so your ideas run smoothly and exploiters stay out.
+        </p>
+
+        <div class="hero-actions">
+          <a href="https://discord.com/users/1228623305691365477" target="_blank" rel="noopener noreferrer" class="btn-primary sheen-btn discord-dm-link">
+            <span>Message on Discord &nearr;</span>
+          </a>
+          <a href="#work" class="btn-ghost">View Work &darr;</a>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card spotlight-card">
+            <div class="stat-value" data-count-to="62" data-suffix="M+">62M+</div>
+            <div class="stat-label">Game Visits</div>
+          </div>
+          <div class="stat-card spotlight-card">
+            <div class="stat-value" data-count-to="3" data-suffix="+ Yrs">3+ Yrs</div>
+            <div class="stat-label">Scripting</div>
+          </div>
+          <div class="stat-card spotlight-card">
+            <div class="stat-value" data-count-to="100" data-suffix="%">100%</div>
+            <div class="stat-label">Custom Code</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-code">
+        <div class="code-window" id="hero-code-card">
+          <div class="code-topbar">
+            <div class="window-dots" aria-hidden="true">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <div class="code-meta">
+              <span class="code-filename">ServerSetup.luau</span>
+              <a href="https://gist.github.com/altblfr/f50ec46ea33a3f70d6c669e4195d87b7" target="_blank" rel="noopener noreferrer" class="repo-link compact" data-repo-key="hero">View Module &nearr;</a>
+            </div>
+          </div>
+          <pre class="code-body"><code><span class="kw">function</span> ServerSetup:<span class="fn">Init</span>()
+  ServerService:<span class="fn">RegisterGun</span>(
+    <span class="str">'Ak 47'</span>,
+    ReplicatedStorage.Datas
+      .GunConfigurations[<span class="str">'Ak 47'</span>],
+    ReplicatedStorage.Assets
+      .ViewModels[<span class="str">'Ak 47'</span>]
+  )
+
+  Players.PlayerAdded:<span class="fn">Connect</span>(<span class="kw">function</span>(plr)
+    plr.CharacterAdded:<span class="fn">Connect</span>(<span class="kw">function</span>()
+      <span class="kw">local</span> tool = Instance.<span class="fn">new</span>(<span class="str">'Tool'</span>)
+      tool.Name = <span class="str">'Ak 47'</span>
+      tool.Parent = plr.Backpack
+    <span class="kw">end</span>)
+  <span class="kw">end</span>)
+<span class="kw">end</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-head reveal">
+        <div class="section-title-row">
+          <span class="section-num">01</span>
+          <h2>About &amp; What I Build</h2>
+        </div>
+        <div class="accent-bar"></div>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-left reveal">
+          <div class="about-profile">
+            <div class="avatar-frame">
+              <img src="assets/avatar.webp?v=22" alt="altblfr Roblox avatar" />
+            </div>
+            <div>
+              <div class="about-name">altblfr</div>
+              <div class="about-role">ROBLOX DEVELOPER</div>
+            </div>
+          </div>
+
+          <p class="about-lead">
+            Roblox scripter with <span class="gold-highlight">3+ years</span> of experience who has contributed to over <span class="gold-highlight">62M+ game visits</span>.
+          </p>
+
+          <p class="about-body">
+            From smooth guns and realistic cars to smart NPCs and safe data saving, I write clean scripts that keep your game fast and are easy to build on later using reliable tools like ProfileStore, ByteNet, Promise, Cmdr, and Maid.
+          </p>
+
+          <div class="systems-wrap">
+            <div class="systems-label">SYSTEMS I'VE BUILT</div>
+            <div class="chips">
+              <span class="chip">Vehicles</span>
+              <span class="chip">FPS</span>
+              <span class="chip">Smart NPCs</span>
+              <span class="chip">Combat</span>
+              <span class="chip">Data Saving</span>
+              <span class="chip">Procedural Generation</span>
+              <span class="chip">RNG</span>
+              <span class="chip">Tower Defense</span>
+              <span class="chip chip-more">And more!</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-card spotlight-card reveal" style="--delay: 0ms">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Performance First</h3>
+            <p>Parallel Luau and optimized client-server scripts built to keep frame rates smooth.</p>
+          </div>
+
+          <div class="bento-card spotlight-card reveal" style="--delay: 70ms">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+                <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+                <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+                <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+              </svg>
+            </div>
+            <h3>Modular &amp; Clean</h3>
+            <p>Organized scripts built so your team can update or expand features easily.</p>
+          </div>
+
+          <div class="bento-card spotlight-card reveal" style="--delay: 140ms">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Exploit-Safe</h3>
+            <p>Important checks stay protected on the server so exploiters can't abuse remotes.</p>
+          </div>
+
+          <div class="bento-card spotlight-card reveal" style="--delay: 210ms">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 7v5l3 2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Fast &amp; Clear Updates</h3>
+            <p>DMs open with regular video demos from the first message to final delivery.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="section-head reveal">
+        <div class="section-title-row">
+          <span class="section-num">02</span>
+          <h2>My Work</h2>
+        </div>
+        <div class="accent-bar"></div>
+      </div>
+
+      <div class="projects-stack">
+        <article class="project-card spotlight-card reveal">
+          <div class="media-slot" data-media-key="ai" data-title="Optimized AI System" data-kind="video"></div>
+          <div class="project-info">
+            <h3>Optimized AI System</h3>
+            <p>NPCs and enemies that chase and react smoothly, even when dozens are active at once without lagging the server.</p>
+            <div class="tech-row">
+              <span class="tech-pill">Parallel Luau</span>
+              <span class="tech-pill">Behavior Trees</span>
+              <span class="tech-pill">Smooth &amp; Server Efficient</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card spotlight-card reveal reverse">
+          <div class="project-info">
+            <h3>Advanced FPS System</h3>
+            <p>Smooth guns with accurate shots, snappy recoil, camera movement, and weapons that are easy to add.</p>
+            <div class="tech-row">
+              <span class="tech-pill">Modular Weapons</span>
+              <span class="tech-pill">Easy to Expand</span>
+              <span class="tech-pill">Clean &amp; Optimized Code</span>
+            </div>
+          </div>
+          <div class="media-slot" data-media-key="fps" data-title="Advanced FPS System" data-kind="video"></div>
+        </article>
+
+        <article class="project-card spotlight-card reveal">
+          <div class="media-slot" data-media-key="backrooms" data-title="Backrooms Generator" data-kind="video"></div>
+          <div class="project-info">
+            <h3>Backrooms Generator</h3>
+            <p>Automatically builds endless, connected rooms and hallways so players get a fresh layout every single run.</p>
+            <div class="tech-row">
+              <span class="tech-pill">Highly Customizable</span>
+              <span class="tech-pill">Easy to Expand</span>
+              <span class="tech-pill">Zero Gap Room Snapping</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card spotlight-card reveal reverse">
+          <div class="project-info">
+            <h3>Raycast Vehicle System</h3>
+            <p>Realistic cars with working suspension and drifting that feel instant to drive, even for players with high ping.</p>
+            <div class="tech-row">
+              <span class="tech-pill">Parallelized Math</span>
+              <span class="tech-pill">Easy to Customize</span>
+              <span class="tech-pill">Spring Suspension &amp; Low Latency</span>
+            </div>
+          </div>
+          <div class="media-slot" data-media-key="vehicles" data-title="Raycast Vehicle System" data-kind="video"></div>
+        </article>
+
+        <article class="project-full spotlight-card reveal">
+          <div class="project-full-head">
+            <h3>Steal a X Game</h3>
+          </div>
+
+          <div class="feature-grid">
+            <div class="feature-item">
+              <strong>Smooth Animations:</strong>
+              <span>Lucky blocks animate cleanly with zero FPS drop.</span>
+            </div>
+            <div class="feature-item">
+              <strong>Safe Data Saving:</strong>
+              <span>Reliably saves cash, stats, and rebirths using ProfileService.</span>
+            </div>
+            <div class="feature-item">
+              <strong>Live Map Events:</strong>
+              <span>Timed events change the map and add rare mutations.</span>
+            </div>
+            <div class="feature-item">
+              <strong>Rebirth System:</strong>
+              <span>Full rebirth loop with permanent cash multipliers.</span>
+            </div>
+          </div>
+
+          <div class="gallery-3">
+            <div class="media-slot compact" data-media-key="steal1" data-title="Steal a X Game | Showcase 1" data-kind="gif"></div>
+            <div class="media-slot compact" data-media-key="steal2" data-title="Steal a X Game | Showcase 2" data-kind="gif"></div>
+            <div class="media-slot compact" data-media-key="steal3" data-title="Steal a X Game | Showcase 3" data-kind="gif"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="games" class="section">
+      <div class="section-head reveal">
+        <div class="section-title-row">
+          <span class="section-num">03</span>
+          <h2>Games I Contributed To</h2>
+        </div>
+        <div class="accent-bar"></div>
+      </div>
+
+      <div class="games-grid">
+        <a href="https://www.roblox.com/games/118753245925059/Climb-Poppy-Playtime-Tower" target="_blank" rel="noopener noreferrer" class="game-card spotlight-card reveal" style="--delay: 0ms">
+          <div class="game-thumb">
+            <img src="assets/game-poppy.png?v=22" alt="Climb Poppy Playtime Tower" loading="lazy" />
+          </div>
+          <div class="game-body">
+            <div class="game-title-row">
+              <h3>Climb Poppy Playtime Tower</h3>
+              <span class="game-ext" aria-hidden="true">&nearr;</span>
+            </div>
+            <div class="game-stats">
+              <span class="game-stat game-stat-primary">28.9M+ Visits</span>
+              <span class="game-stat">61% Like Ratio</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://www.roblox.com/games/97076970420985/Climb-Scary-FNAF-Tower" target="_blank" rel="noopener noreferrer" class="game-card spotlight-card reveal" style="--delay: 70ms">
+          <div class="game-thumb">
+            <img src="assets/game-fnaf.png?v=22" alt="Climb Scary FNAF Tower" loading="lazy" />
+          </div>
+          <div class="game-body">
+            <div class="game-title-row">
+              <h3>Climb Scary FNAF Tower</h3>
+              <span class="game-ext" aria-hidden="true">&nearr;</span>
+            </div>
+            <div class="game-stats">
+              <span class="game-stat game-stat-primary">24.1M+ Visits</span>
+              <span class="game-stat">78% Like Ratio</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://www.roblox.com/games/99337046717467/Climb-Soccer-Tower" target="_blank" rel="noopener noreferrer" class="game-card spotlight-card reveal" style="--delay: 140ms">
+          <div class="game-thumb">
+            <img src="assets/game-soccer.png?v=22" alt="Climb Soccer Tower" loading="lazy" />
+          </div>
+          <div class="game-body">
+            <div class="game-title-row">
+              <h3>Climb Soccer Tower</h3>
+              <span class="game-ext" aria-hidden="true">&nearr;</span>
+            </div>
+            <div class="game-stats">
+              <span class="game-stat game-stat-primary">9.7M+ Visits</span>
+              <span class="game-stat">69% Like Ratio</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="pricing" class="section">
+      <div class="section-head reveal">
+        <div class="section-title-row">
+          <span class="section-num">04</span>
+          <h2>Pricing &amp; How It Works</h2>
+        </div>
+        <div class="accent-bar"></div>
+      </div>
+
+      <div class="pricing-grid reveal">
+        <div class="price-card spotlight-card">
+          <div class="price-tier">SMALL TASKS</div>
+          <div class="price-amount">$15+</div>
+          <p>Bug fixes, small scripts, simple UI logic, or tweaks.</p>
+          <ul class="price-list">
+            <li>Bug fixes and quick tweaks</li>
+            <li>Small standalone scripts</li>
+            <li>Clean, ready to use code</li>
+          </ul>
+        </div>
+
+        <div class="price-card featured spotlight-card">
+          <div class="price-tier accent">GAME SYSTEMS</div>
+          <div class="price-amount">Advanced</div>
+          <p>Combat, shops, vehicles, AI, data saving, or full game features.</p>
+          <ul class="price-list">
+            <li>Combat, AI, shops, or vehicles</li>
+            <li>Server security checks included</li>
+            <li>Modular scripts built to expand</li>
+          </ul>
+        </div>
+
+        <div class="price-card spotlight-card">
+          <div class="price-tier">PAYMENT</div>
+          <div class="price-amount">USD / Robux</div>
+          <p>Or percentage share (only if the game is already doing well).</p>
+          <ul class="price-list">
+            <li>PayPal, USD, or Robux</li>
+            <li>Test place demo before final pay</li>
+            <li>Percentage share for active games</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-wrap">
+        <div class="timeline-line" aria-hidden="true"></div>
+        <div class="steps-grid">
+          <div class="step-card spotlight-card reveal" style="--delay: 0ms">
+            <div class="step-node">01</div>
+            <div class="step-num">Message</div>
+            <p>Tell me what you need on Discord.</p>
+          </div>
+          <div class="step-card spotlight-card reveal" style="--delay: 70ms">
+            <div class="step-node">02</div>
+            <div class="step-num">Quote</div>
+            <p>We agree on a fair price and timeline.</p>
+          </div>
+          <div class="step-card spotlight-card reveal" style="--delay: 140ms">
+            <div class="step-node">03</div>
+            <div class="step-num">Updates</div>
+            <p>I send video demos while I build.</p>
+          </div>
+          <div class="step-card spotlight-card reveal" style="--delay: 210ms">
+            <div class="step-node">04</div>
+            <div class="step-num">Delivery</div>
+            <p>You test it, pay, and get the scripts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="contact-card spotlight-card reveal">
+        <div class="contact-inner">
+          <div class="status-pill contact-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>05 &middot; OPEN FOR COMMISSIONS</span>
+          </div>
+          <h2>Need a scripter?</h2>
+          <p class="contact-lead">
+            Message me on Discord with what you need and I'll reply with a price and timeline.
+          </p>
+          <div class="contact-perks">
+            <span class="contact-perk">USD / Robux / %</span>
+            <span class="contact-perk">Test Demo First</span>
+            <span class="contact-perk">Clean Source Scripts</span>
+          </div>
+          <div class="contact-actions">
+            <a href="https://discord.com/users/1228623305691365477" target="_blank" rel="noopener noreferrer" class="btn-primary sheen-btn discord-dm-link">
+              <span>Message on Discord &nearr;</span>
+            </a>
+          </div>
+          <div class="contact-handle">Discord username: <code>altblfr</code></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#games">Games</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">&uarr;</button>
+
+  <script src="media-config.js?v=22"></script>
+  <script src="script.js?v=22"></script>
+</body>
+</html>
