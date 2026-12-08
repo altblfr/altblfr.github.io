@@ -96,10 +96,8 @@
           <pre class="code-body"><code><span class="kw">function</span> ServerSetup:<span class="fn">Init</span>()
   ServerService:<span class="fn">RegisterGun</span>(
     <span class="str">'Ak 47'</span>,
-    ReplicatedStorage.Datas
-      .GunConfigurations[<span class="str">'Ak 47'</span>],
-    ReplicatedStorage.Assets
-      .ViewModels[<span class="str">'Ak 47'</span>]
+    ReplicatedStorage.Datas.GunConfigurations[<span class="str">'Ak 47'</span>],
+    ReplicatedStorage.Assets.ViewModels[<span class="str">'Ak 47'</span>]
   )
 
   Players.PlayerAdded:<span class="fn">Connect</span>(<span class="kw">function</span>(plr)
